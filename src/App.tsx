@@ -1,4 +1,5 @@
 import React from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import Preloader from './components/Preloader';
 import GlobalCursor from './components/GlobalCursor';
 import PurpleCosmicBackground from './components/PurpleCosmicBackground';
@@ -39,6 +40,7 @@ export const App: React.FC = () => {
           <ContactSection />
         </div>
       </div>
+      <Analytics />
     </div>
   );
 };
