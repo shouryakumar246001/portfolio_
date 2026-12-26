@@ -23,7 +23,7 @@ Live site: **[portfolio-shouryakumar.vercel.app](https://portfolio-shouryakumar.
 
 ## 🛠️ Tech Stack
 
-- **Core**: React 19, TypeScript, Vite
+- **Core**: React 18, TypeScript, Vite
 - **Styling**: Tailwind CSS, PostCSS, Custom SVG Icons
 - **3D & Graphics**: Three.js, WebGL
 - **Audio**: Web Audio API (real-time synthesizer)
@@ -54,8 +54,8 @@ Want to run this on your own machine? It only takes a couple of minutes:
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/shouryakumar246001/portfolio.git
-cd portfolio
+git clone https://github.com/shouryakumar246001/portfolio_.git
+cd portfolio_
 
 # 2. Install dependencies
 npm install
